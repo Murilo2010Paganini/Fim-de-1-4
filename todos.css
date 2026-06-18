@@ -1,0 +1,7 @@
+@view-transition{
+    :nth-last-of-type
+}
+
+::view-transition-group{
+    animation-duration: 1s;
+}
